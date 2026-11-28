@@ -1,0 +1,311 @@
+# MASTER PROMPT ? BUILD A PROFESSIONAL SRI LANKA TRAVEL WEBSITE
+
+Act as a world-class web designer, UI/UX expert, and full-stack web developer.
+
+Create a beautiful, modern, premium, fully responsive tourism website for a Sri Lankan travel agency targeting Korean tourists and international visitors.
+
+## 1. Website Identity
+
+Website name: Sri Lanka Travel ? 스리랑카 여행
+
+Main Korean slogan:
+"인도양의 진주, 스리랑카!"
+
+English meaning:
+"The Pearl of the Indian Ocean!"
+
+The main website language must be Korean.
+
+Create a premium tropical travel design with:
+- Emerald green
+- Ocean blue
+- Warm golden accents
+- White backgrounds
+- Beautiful large travel photography
+- Modern Korean typography
+- Smooth animations
+- Rounded cards and elegant buttons
+
+The website should look like a professional international travel company.
+
+## 2. Language Switcher
+
+Place a language selector at the very top-right of the website.
+
+Include four languages:
+
+1. 한국어 (Korean) ? Default
+2. ????? (Sinhala)
+3. Filipino (Tagalog)
+4. English
+
+When visitors select a language, translate the entire website, including:
+- Navigation menus
+- Headings
+- Travel destinations
+- Package descriptions
+- Prices and conditions
+- Booking forms
+- Contact information
+- Buttons and notifications
+
+Do not simply translate the homepage. Every page and section must support all four languages.
+
+Remember the visitor's selected language when navigating between pages.
+
+## 3. Homepage ? Hero Section
+
+Create a stunning full-screen hero section featuring beautiful Sri Lankan scenery.
+
+Use high-quality photographs of:
+- Sigiriya Rock Fortress
+- Tropical beaches
+- Elephants
+- Tea plantations
+- Waterfalls
+- Ancient temples
+
+Main Korean heading:
+
+"인도양의 진주, 스리랑카에 오신 것을 환영합니다!"
+
+Subheading:
+
+"아름다운 자연, 신비로운 역사, 따뜻한 사람들. 스리랑카에서 특별한 여행을 경험하세요."
+
+English meaning:
+"Welcome to Sri Lanka, the Pearl of the Indian Ocean! Discover breathtaking nature, fascinating history, and warm hospitality."
+
+Add two buttons:
+
+- 여행지 둘러보기 (Explore Destinations)
+- 여행 패키지 보기 (View Travel Packages)
+
+## 4. Popular Destinations in Sri Lanka
+
+Create beautiful photo cards for the following destinations.
+
+Each card must contain a large photograph, Korean destination name, short Korean description, and an Explore More button.
+
+Include:
+
+1. Sigiriya Rock Fortress ? 시기리야
+2. Temple of the Sacred Tooth Relic ? 불치사 (캔디)
+3. Yala National Park ? 얄라 국립공원
+4. Sinharaja Rainforest ? 신하라자 열대우림
+5. Trincomalee ? 트링코말리
+6. Colombo ? 콜롬보
+7. Nuwara Eliya ? 누와라엘리야
+8. Galle Fort ? 갈레 요새
+9. Anuradhapura ? 아누라다푸라
+10. Polonnaruwa ? 폴론나루와
+11. Peradeniya Botanical Garden ? 페라데니야 식물원
+12. Beautiful Waterfalls ? 아름다운 폭포
+
+Use authentic, high-quality Sri Lankan travel photographs.
+
+## 5. Wildlife and Nature
+
+Create a special section titled:
+
+"스리랑카의 아름다운 자연과 야생동물"
+
+Show beautiful photographs of:
+
+- Sri Lankan elephants
+- Leopards
+- Peacocks
+- Turtles
+- Monkeys
+- Tropical birds
+- Rainforests
+- Waterfalls
+
+Add a special section for elephant safaris and wildlife experiences.
+
+Use responsible wildlife tourism messaging. Do not encourage touching, feeding, or disturbing wild animals.
+
+## 6. Travel Packages ? Three Packages
+
+Create three attractive travel package cards.
+
+All prices must be clearly displayed in US Dollars per person.
+
+### PACKAGE 1 ? 3 DAYS
+
+Korean title: 3일 스리랑카 여행
+
+Price: $140 per person
+
+Features:
+- 3-day travel experience
+- Accommodation
+- Meals
+- Local transportation
+- Tourist sightseeing expenses
+
+Button: 지금 예약하기 (Book Now)
+
+### PACKAGE 2 ? 5 DAYS
+
+Korean title: 5일 스리랑카 여행
+
+Price: $160 per person
+
+Features:
+- 5-day travel experience
+- Accommodation
+- Meals
+- Local transportation
+- Tourist sightseeing expenses
+
+Button: 지금 예약하기 (Book Now)
+
+### PACKAGE 3 ? 7 DAYS
+
+Korean title: 7일 스리랑카 여행
+
+Price: $180 per person
+
+Features:
+- 7-day travel experience
+- Accommodation
+- Meals
+- Local transportation
+- Tourist sightseeing expenses
+
+Button: 지금 예약하기 (Book Now)
+
+Make the 5-day package visually highlighted as a popular option.
+
+Important:
+All package prices are per person. Do not calculate or advertise any additional inclusions that have not been specified by the travel agency.
+
+## 7. Important Travel Information and Conditions
+
+Create a clearly visible section titled:
+
+"여행 예약 및 이용 안내"
+
+Include these conditions in Korean:
+
+1. 항공권 예약 및 구매는 여행객 본인이 직접 진행해야 합니다.
+
+2. 여행 날짜와 항공편 도착 및 출발 시간은 반드시 사전에 여행사와 연락하여 협의해야 합니다.
+
+3. 여행 첫날 스리랑카 공항에 도착하면 여행 패키지 요금 전액을 결제해야 합니다.
+
+4. 패키지 요금을 전액 결제한 이후에는 여행 기간 동안의 숙박, 식사, 현지 교통 및 관광 관련 비용을 여행사에서 부담합니다.
+
+5. 개인 쇼핑, 개인 구매 및 기타 개인적인 지출은 여행객 본인이 부담해야 합니다.
+
+Make this section easy to read with icons and highlighted information.
+
+Do not imply that international airfare is included in the package price.
+
+## 8. Booking and Reservation Form
+
+Create a professional booking form.
+
+Required fields:
+
+- Full Name
+- Nationality
+- Email Address
+- WhatsApp Number
+- Number of Travelers
+- Selected Package (3 Days / 5 Days / 7 Days)
+- Expected Arrival Date
+- Flight Arrival Time
+- Special Requests
+
+Add a checkbox:
+
+"I have read and agree to the travel package conditions."
+
+Submit button:
+
+"여행 예약 문의하기"
+
+When submitted, show a confirmation message explaining that the travel agency will contact the visitor to confirm the booking.
+
+Do not show a fake confirmed reservation.
+
+## 9. About Us Section
+
+Title:
+
+"스리랑카와 함께하는 특별한 여행"
+
+Write a welcoming Korean introduction about exploring Sri Lanka with local travel assistance.
+
+Emphasize:
+- Beautiful destinations
+- Local culture
+- Historical attractions
+- Nature and wildlife
+- Comfortable accommodation
+- Local food
+- Friendly hospitality
+
+Use a beautiful photograph of Sri Lanka.
+
+## 10. Contact Us Section
+
+Create a professional contact section.
+
+Include editable placeholders for:
+
+- Travel Agency Name
+- Contact Person: Ajith
+- WhatsApp Number
+- Telephone Number
+- Email Address
+- Office Address
+- Social Media Links
+
+Add a WhatsApp contact button.
+
+Do not invent telephone numbers, email addresses, or business addresses.
+
+## 11. Footer
+
+Include:
+- Website logo
+- Korean slogan
+- Quick navigation links
+- Language selector
+- Contact details
+- Travel package links
+- Travel conditions
+- Copyright information
+
+## 12. Technical Requirements
+
+Build a complete, working, responsive website.
+
+Requirements:
+- Desktop, tablet and mobile compatibility.
+- Functional four-language selector.
+- Modern navigation menu.
+- Smooth scrolling.
+- Interactive destination cards.
+- Working booking form with validation.
+- WhatsApp contact integration using a configurable phone number.
+- Search-engine-friendly page titles and descriptions.
+- Fast loading and optimized photographs.
+- Accessible design and readable text.
+- No broken links or placeholder images in the finished website.
+
+Use React, modern CSS and JavaScript if supported by the platform.
+
+Keep all travel package prices and agency contact information easy to edit.
+
+IMPORTANT:
+The entire website must initially appear in Korean. Visitors must be able to switch to Sinhala, Filipino or English at any time.
+
+FINAL GOAL:
+
+Create an elegant, trustworthy, visually stunning Sri Lankan travel website that attracts Korean tourists and encourages them to explore and book Sri Lankan travel packages.
+
+The overall experience should feel like a premium international tourism website.
